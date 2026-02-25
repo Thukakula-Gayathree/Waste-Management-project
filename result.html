@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Prediction Result</h2>
+
+    <p class="result"><b>Waste Type:</b> {{ prediction }}</p>
+
+    <div class="confidence">
+        <h4>Confidence Scores</h4>
+        <ul>
+            {% for cls, score in confidence.items() %}
+                <li>{{ cls }} : {{ score }}%</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <img src="{{ image_url }}" width="250">
+
+    <br>
+    <a href="/">Try another</a>
+</div>
+
+</body>
+</html>

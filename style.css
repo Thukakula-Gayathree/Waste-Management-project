@@ -1,0 +1,99 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f8f5, #fef9e7); /* pastel green + cream */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+/* Headings */
+h2 {
+    color: #2d6a4f; /* muted green */
+    margin-bottom: 20px;
+}
+
+/* File input */
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #95d5b2; /* pastel green */
+    border-radius: 10px;
+    background: #f1fdf7;
+    cursor: pointer;
+}
+
+/* Button */
+button {
+    background: #95d5b2; /* pastel green */
+    color: #1b4332;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    background: #74c69d;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Result text */
+.result {
+    font-size: 20px;
+    color: #34495e;
+    margin-top: 15px;
+}
+
+/* Confidence box */
+.confidence {
+    background: #edf6f9; /* pastel blue */
+    border-left: 5px solid #90dbf4;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.confidence h4 {
+    margin-top: 0;
+    color: #468faf;
+}
+
+.confidence li {
+    list-style: none;
+    padding: 5px 0;
+    color: #34495e;
+}
+
+/* Image */
+img {
+    margin-top: 20px;
+    border-radius: 14px;
+    border: 3px solid #95d5b2;
+}
+
+/* Link */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #52b788;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #40916c;
+    text-decoration: underline;
+}
